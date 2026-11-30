@@ -1,0 +1,12 @@
+# Zorunlu bağımlılıklar - Python 3.12'de (Dockerfile ile aynı) test edilmiş sürümlere sabitlenmiştir.
+streamlit==1.67.0
+streamlit-autorefresh==1.0.1
+yfinance==1.8.0
+pandas==3.0.6
+numpy==2.5.4
+requests==2.34.2
+plotly==7.2.0
+openpyxl==3.1.5
+
+# Test
+pytest==9.2.0

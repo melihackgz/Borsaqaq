@@ -1,0 +1,12 @@
+# OPSİYONEL kaynaklar. Kurulu değilse uygulama çalışmaya devam eder: bu kaynaklar sessizce devre dışı kalır
+# (sağlık panelinde "kurulu değil" görünür) ve veri Yahoo Finance / İş Yatırım'dan alınır.
+#
+# Kurulum:  pip install -r requirements-optional.txt
+#
+# Canlı fiyat anlık görüntüsü (TradingView teknik analiz uç noktası; resmi API değildir):
+tradingview-ta==3.3.0
+
+# TradingView geçmiş veri (15 dk / günlük). PyPI'da YOK; yalnızca git'ten kurulur. Resmi olmayan websocket
+# kullanır (TradingView kullanım şartlarını ve kararlılığı kendi sorumluluğunuzda değerlendirin).
+# Aşağıdaki commit, API uyumu (TvDatafeed, Interval.in_15_minute / in_daily, get_hist) kontrol edilerek sabitlenmiştir.
+tvdatafeed @ git+https://github.com/rongardF/tvdatafeed.git@e6f6aaa7de439ac6e454d9b26d2760ded8dc4923
